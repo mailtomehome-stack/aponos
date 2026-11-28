@@ -11,27 +11,27 @@
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=5">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=5">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#faf6ec;--bg2:#f4ecd9;--card:#fffdf7;--ink:#26231b;--mute:#645e4f;--line:#e6dcc1;
-  --green:#2f6e4e;--green-d:#245a40;--green-s:#d8f1e3;--blue:#1d5a9e;--blue-s:#d4e6fc;--gold:#a8703a;--gold-s:#fde8c0;--rose-s:#fde0e6;
-  --stg:linear-gradient(135deg,#bfe9d3 0%,#b6e2dc 52%,#bad8f7 100%);--stb:linear-gradient(135deg,#b9d5f8 0%,#c3dbfa 55%,#bdebd6 100%);
-  --btn:#2f6e4e;--btn-ink:#fff;--shadow:0 30px 50px -34px rgba(70,56,24,.6),0 2px 6px rgba(70,56,24,.06);--wm-filter:none;--glass:rgba(250,246,236,.86);
+  --bg:#f5fbfc;--bg2:#e8f5f6;--card:#ffffff;--ink:#14323f;--mute:#4a6573;--line:#d5e8ee;
+  --green:#1b8a68;--green-d:#14705a;--green-s:#d6f4e8;--blue:#2a6fb8;--blue-s:#dbeaff;--gold:#b7812c;--gold-s:#fff0cc;--rose-s:#ffe3ea;
+  --stg:linear-gradient(135deg,#c4f0dd 0%,#bfe9e8 52%,#c7ddfb 100%);--stb:linear-gradient(135deg,#c3dafa 0%,#cfe3fb 55%,#c4efe0 100%);
+  --btn:#1b8a68;--btn-ink:#fff;--shadow:0 30px 50px -34px rgba(24,84,130,.5),0 2px 6px rgba(24,84,130,.06);--wm-filter:none;--glass:rgba(245,251,252,.86);
 }
 :root[data-theme="dark"]{
-  --bg:#171a17;--bg2:#1e231f;--card:#202622;--ink:#efe9da;--mute:#b4ad9a;--line:#37403a;
+  --bg:#0e1b21;--bg2:#13252d;--card:#152a33;--ink:#e8f4f6;--mute:#a9c0ca;--line:#27414c;
   --stg:linear-gradient(135deg,color-mix(in srgb,var(--green) 22%,var(--bg)) 0%,color-mix(in srgb,var(--green) 14%,color-mix(in srgb,var(--blue) 12%,var(--bg))) 52%,color-mix(in srgb,var(--blue) 20%,var(--bg)) 100%);--stb:linear-gradient(135deg,color-mix(in srgb,var(--blue) 24%,var(--bg)) 0%,color-mix(in srgb,var(--blue) 16%,color-mix(in srgb,var(--green) 8%,var(--bg))) 55%,color-mix(in srgb,var(--green) 16%,var(--bg)) 100%);
-  --green:#8fc7a1;--green-d:#a6d6b6;--green-s:#24362b;--blue:#8cb8e6;--blue-s:#22324a;--gold:#e0b27b;--gold-s:#3a2f1f;--rose-s:#3a2a2d;
-  --btn:#8fc7a1;--btn-ink:#13221a;--shadow:0 30px 50px -34px rgba(0,0,0,.85);--wm-filter:invert(1) brightness(1.15);--glass:rgba(23,26,23,.86);color-scheme:dark}
+  --green:#6fd3ae;--green-d:#8fe0c0;--green-s:#183a33;--blue:#8dbdf2;--blue-s:#1c3350;--gold:#e5bb7c;--gold-s:#3a3220;--rose-s:#3a2a2f;
+  --btn:#6fd3ae;--btn-ink:#0c211b;--shadow:0 30px 50px -34px rgba(0,0,0,.85);--wm-filter:invert(1) brightness(1.15);--glass:rgba(14,27,33,.86);color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.62 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;
-  background-image:radial-gradient(900px 420px at 88% -80px,color-mix(in srgb,var(--green-s) 70%,transparent),transparent 70%),radial-gradient(800px 380px at -10% 24%,color-mix(in srgb,var(--gold-s) 65%,transparent),transparent 70%);background-repeat:no-repeat}
+  background-image:radial-gradient(900px 460px at 90% -90px,color-mix(in srgb,var(--blue-s) 85%,transparent),transparent 70%),radial-gradient(820px 420px at -10% 18%,color-mix(in srgb,var(--green-s) 80%,transparent),transparent 70%);background-repeat:no-repeat}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--green);text-underline-offset:3px}
 .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.01em;line-height:1.14;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:Poppins,Inter,sans-serif;font-weight:600;letter-spacing:-.01em;line-height:1.14;margin:0;text-wrap:balance}
 h1{font-size:clamp(34px,5.4vw,58px)}h2{font-size:clamp(27px,3.6vw,40px)}h3{font-size:22px}
 p{margin:0}
 .eyebrow{display:inline-block;font:700 12.5px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
@@ -77,9 +77,9 @@ section.blk{padding:64px 0}
 /* accueil : ouverture à plat, échelle réelle (aucune perspective, aucun élément inventé) */
 .hero2{position:relative;overflow:hidden;padding:52px 0 56px;isolation:isolate}
 .hero2::before{content:"";position:absolute;inset:0 0 auto 0;height:760px;z-index:-1;
-  background:radial-gradient(640px 380px at 12% 8%,color-mix(in srgb,var(--green-s) 90%,transparent),transparent 70%),radial-gradient(560px 360px at 92% 4%,color-mix(in srgb,var(--gold-s) 85%,transparent),transparent 72%)}
+  background:radial-gradient(640px 380px at 12% 8%,color-mix(in srgb,var(--green-s) 90%,transparent),transparent 70%),radial-gradient(520px 320px at 94% 2%,color-mix(in srgb,var(--gold-s) 60%,transparent),transparent 72%)}
 .h2-copy{text-align:center;max-width:920px;margin:0 auto;padding-inline:20px;display:flex;flex-direction:column;align-items:center}
-.hero2 h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(40px,6.2vw,76px);line-height:1.04;letter-spacing:-.028em;font-optical-sizing:auto;margin:22px 0 20px;color:var(--ink);text-wrap:balance}
+.hero2 h1{font-family:Poppins,Inter,sans-serif;font-weight:600;font-size:clamp(40px,6.2vw,76px);line-height:1.04;letter-spacing:-.028em;font-optical-sizing:auto;margin:22px 0 20px;color:var(--ink);text-wrap:balance}
 .hero2 h1 .ln{display:block}
 .hero2 h1 em{font-style:italic;font-weight:500;letter-spacing:-.02em;position:relative;white-space:nowrap;padding:0 .06em .04em;
   background:linear-gradient(96deg,var(--green-d) 0%,#2f8a63 52%,#4a7fb3 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -129,7 +129,7 @@ section.blk{padding:64px 0}
 .win img{width:100%}
 .gestes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .geste{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:grid;gap:10px;align-content:start}
-.geste .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--green-s);color:var(--green-d);font:600 20px/1 Fraunces,serif}
+.geste .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--green-s);color:var(--green-d);font:600 20px/1 Poppins,Inter,sans-serif}
 .geste:nth-child(2) .n{background:var(--blue-s);color:var(--blue)}.geste:nth-child(3) .n{background:var(--gold-s);color:var(--gold)}
 .geste p{color:var(--mute);font-size:16px}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
@@ -143,7 +143,7 @@ section.blk{padding:64px 0}
 .mini{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .mini a{display:grid;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;text-decoration:none;color:inherit}
 .mini a:hover{border-color:var(--green)}
-.mini b{font:600 20px/1.2 Fraunces,serif}.mini span{color:var(--mute);font-size:15.5px}
+.mini b{font:600 20px/1.2 Poppins,Inter,sans-serif}.mini span{color:var(--mute);font-size:15.5px}
 .band{background:var(--green);color:#fff;border-radius:30px;padding:46px clamp(22px,5vw,56px);display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center;justify-content:space-between}
 .band h2{color:#fff;max-width:18em}.band p{color:rgba(255,255,255,.86);margin-top:8px}
 .band .btn{background:#fff;color:#173f2b;border-color:#fff;box-shadow:0 12px 26px -12px rgba(0,0,0,.5);min-height:58px;padding:0 34px;font-size:18px;font-weight:700;letter-spacing:.005em}
@@ -160,7 +160,7 @@ section.blk{padding:64px 0}
 .show button[role="tab"] b{font:600 16.5px/1.2 Inter,sans-serif;color:var(--ink)}
 .show button[role="tab"] span{font-size:14px;line-height:1.4}
 .show button[role="tab"]:hover{background:var(--bg2)}
-.show button[role="tab"][aria-selected="true"]{background:var(--card);border-color:var(--line);box-shadow:0 14px 30px -24px rgba(70,56,24,.6)}
+.show button[role="tab"][aria-selected="true"]{background:var(--card);border-color:var(--line);box-shadow:0 14px 30px -24px rgba(24,84,130,.5)}
 .show.dep button[aria-selected="true"] b{color:var(--blue)}.show.res button[aria-selected="true"] b{color:var(--green-d)}
 .show button[role="tab"]:focus-visible{outline:3px solid var(--gold)}
 .show .stage{position:sticky;top:92px}
@@ -206,22 +206,22 @@ section.blk{padding:64px 0}
 .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .trust div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:grid;gap:8px;align-content:start}
 .trust .ic{font-size:26px;line-height:1}
-.trust b{font:600 20px/1.25 Fraunces,serif}.trust p{color:var(--mute);font-size:16px}
+.trust b{font:600 20px/1.25 Poppins,Inter,sans-serif}.trust p{color:var(--mute);font-size:16px}
 
 /* confiance : relevé détaillé */
 .spec{margin:0;display:grid;gap:14px}
 .spec .row{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:8px 30px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 28px}
 .spec dt{display:grid;gap:8px;align-content:start}.spec dd{margin:0;display:grid;gap:12px;min-width:0}
-.spec h3{font:600 20px/1.25 Fraunces,serif;margin:0}
+.spec h3{font:600 20px/1.25 Poppins,Inter,sans-serif;margin:0}
 .spec .tag{justify-self:start;font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--green-d);background:var(--green-s);border-radius:999px;padding:6px 10px}
 .spec p,.spec li{color:var(--mute);font-size:16px;margin:0}
 .spec ul{margin:0;padding-left:20px;display:grid;gap:8px}
 .spec .lim{color:var(--ink);background:var(--gold-s);border-left:3px solid var(--gold);border-radius:10px;padding:12px 16px;font-size:15px}
 .spec code,.plain code{font:500 .86em ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;overflow-wrap:anywhere;color:var(--ink)}
 .duo2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px}
-.duo2 h3{font:600 26px/1.2 Fraunces,serif;margin:8px 0 14px;text-wrap:balance}
+.duo2 h3{font:600 26px/1.2 Poppins,Inter,sans-serif;margin:8px 0 14px;text-wrap:balance}
 .plain{margin:0;padding-left:20px;display:grid;gap:11px;color:var(--mute);font-size:16px}.plain b{color:var(--ink)}
-.altbox{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;background:var(--blue-s);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:4px}.alt-ic{font-size:22px;line-height:1.2}.altbox b{font:600 16px/1.3 Fraunces,serif;color:var(--ink)}.altbox p{margin:4px 0 0;color:var(--mute);font-size:15px;line-height:1.55}
+.altbox{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;background:var(--blue-s);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:4px}.alt-ic{font-size:22px;line-height:1.2}.altbox b{font:600 16px/1.3 Poppins,Inter,sans-serif;color:var(--ink)}.altbox p{margin:4px 0 0;color:var(--mute);font-size:15px;line-height:1.55}
 .refs{padding-left:20px;margin-top:6px}
 @media(max-width:900px){.spec .row{grid-template-columns:1fr;padding:22px}.duo2{grid-template-columns:1fr;gap:28px}}
 
@@ -244,15 +244,15 @@ section.blk{padding:64px 0}
 .spec .body p{line-height:1.7;max-width:64ch}
 .spec .body .lim{max-width:64ch}
 .lims-head{margin-bottom:20px}
-.lims-head h3{font:600 26px/1.2 Fraunces,serif;margin:8px 0 0;text-wrap:balance}
+.lims-head h3{font:600 26px/1.2 Poppins,Inter,sans-serif;margin:8px 0 0;text-wrap:balance}
 .lims{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .lm{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:grid;gap:6px;align-content:start}
 .lm::before{content:"";width:28px;height:3px;border-radius:2px;background:var(--gold);margin-bottom:6px}
-.lm b{font:600 17px/1.3 Fraunces,serif;color:var(--ink)}.lm p{color:var(--mute);font-size:15.5px;line-height:1.6;margin:0}
+.lm b{font:600 17px/1.3 Poppins,Inter,sans-serif;color:var(--ink)}.lm p{color:var(--mute);font-size:15.5px;line-height:1.6;margin:0}
 .checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .checks li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:grid;gap:8px;align-content:start}
 .checks .n{width:30px;height:30px;border-radius:50%;background:var(--green-s);color:var(--green-d);font:700 15px/30px Inter,system-ui,sans-serif;text-align:center}
-.checks b{font:600 17px/1.3 Fraunces,serif;color:var(--ink)}.checks p{color:var(--mute);font-size:15.5px;line-height:1.6;margin:0}
+.checks b{font:600 17px/1.3 Poppins,Inter,sans-serif;color:var(--ink)}.checks p{color:var(--mute);font-size:15.5px;line-height:1.6;margin:0}
 .checks code{display:block;font:500 13px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;overflow-wrap:anywhere;color:var(--ink)}
 .checks p code{display:inline;padding:1px 6px;font-size:.88em;border-radius:6px}
 @media(max-width:900px){.lims,.checks{grid-template-columns:1fr}.spec summary{grid-template-columns:minmax(0,1fr) auto;padding:16px 18px}.spec summary .tag{grid-column:1/-1}.spec summary .limdot{grid-column:1;justify-self:start}.spec summary .chev{grid-column:2;grid-row:2}.spec .body{padding:2px 18px 20px}}
@@ -260,7 +260,7 @@ section.blk{padding:64px 0}
 
 .mask{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:34px;align-items:center}
 .mask .paper img{display:block;width:100%;height:auto;border-radius:12px}
-.mask h3{font:600 26px/1.2 Fraunces,serif;margin:0 0 12px;text-wrap:balance}
+.mask h3{font:600 26px/1.2 Poppins,Inter,sans-serif;margin:0 0 12px;text-wrap:balance}
 .mask p{color:var(--mute);font-size:17px;margin:0 0 12px}
 @media(max-width:900px){.mask{grid-template-columns:1fr;gap:22px}}
 
@@ -308,7 +308,7 @@ footer .links a{margin-right:16px}
 .pcard:nth-child(3) .ic{background:var(--gold-s);color:var(--gold)}
 .pcard:nth-child(4) .ic{background:var(--rose-s);color:#a8434f}
 :root[data-theme="dark"] .pcard:nth-child(4) .ic{color:#e8a0a8}
-.pcard h3{font:600 21px/1.2 Fraunces,serif;margin:4px 0 0}
+.pcard h3{font:600 21px/1.2 Poppins,Inter,sans-serif;margin:4px 0 0}
 .pcard p{color:var(--mute);font-size:15.5px;margin:0}
 .pcard .lim{margin-top:4px;padding-top:10px;border-top:1px dashed var(--line);font-size:13.5px;color:var(--mute)}
 .pcard .lim b{color:var(--ink);font-weight:600}
@@ -317,6 +317,27 @@ footer .links a{margin-right:16px}
 .also a,.also em{font-style:normal;font-size:14.5px;padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none}
 @media (max-width:1000px){.prep{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.prep{grid-template-columns:1fr}}
+
+/* maquette « fraîcheur » */
+h1,h2,h3{letter-spacing:-.022em}
+.hero2 h1{font-weight:600;letter-spacing:-.035em}
+.hero2 h1 em{font-weight:500;font-style:italic}
+.eyebrow{color:var(--blue);letter-spacing:.16em}
+.btn{background:linear-gradient(135deg,#22a37b,#1b8a68);border-color:transparent;box-shadow:0 16px 28px -16px rgba(27,138,104,.75)}
+.btn:hover{box-shadow:0 20px 32px -14px rgba(27,138,104,.8)}
+.btn.alt{background:rgba(255,255,255,.7);border:1.5px solid color-mix(in srgb,var(--green) 35%,var(--line));color:var(--green-d);box-shadow:none;backdrop-filter:blur(6px)}
+:root[data-theme="dark"] .btn{background:linear-gradient(135deg,#7fdcb8,#5cc7a0)}
+:root[data-theme="dark"] .btn.alt{background:rgba(21,42,51,.7)}
+.geste,.pcard,.card,.paper,.space{border-color:#d5e8ee}
+.geste{background:rgba(255,255,255,.82);backdrop-filter:blur(6px);box-shadow:0 22px 40px -32px rgba(24,84,130,.45)}
+:root[data-theme="dark"] .geste{background:rgba(21,42,51,.8)}
+
+h1,h2{font-weight:500}
+h3{font-weight:600}
+.hero2 h1{font-weight:500;letter-spacing:-.04em}
+.hero2 h1 em svg{display:none}
+.hero2 h1 em{font-weight:500}
+.geste .n{font-weight:600}
 </style>
 <script>document.documentElement.className='js'</script>
 <script>try{if(localStorage.getItem('providentia-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
@@ -349,7 +370,7 @@ footer .links a{margin-right:16px}
       <ul class="ticks rise" style="--d:.3s"><li>Gratuit</li><li>Données sur votre ordinateur</li><li>Copie Android en lecture</li></ul>
     </div>
     <div class="hstage rise" style="--d:.36s">
-      <figure class="win2"><div class="bar2" aria-hidden="true"><i></i><i></i><i></i><span>Providentia</span></div><img src="img/hero_app.jpg?v=5" width="2400" height="1500" decoding="async" fetchpriority="high" alt="Écran d’accueil de Providentia, espace Ressources : « Bonjour, que voulez-vous faire ? », le geste du moment et cinq tuiles pour ajouter un contrat, un salaire, une aide, un courrier ou vérifier ses droits"></figure>
+      <figure class="win2"><div class="bar2" aria-hidden="true"><i></i><i></i><i></i><span>Providentia</span></div><img src="img/hero_app.jpg?v=11" width="2400" height="1500" decoding="async" fetchpriority="high" alt="Écran d’accueil de Providentia, espace Ressources : « Bonjour, que voulez-vous faire ? », le geste du moment et cinq cartes avec vos chiffres : tâches à traiter, revenus, droits et aides, courriers, tableau de bord"></figure>
       <figure class="ph2"><img src="img/hero_phone.jpg?v=3" width="720" height="1560" decoding="async" alt="Page Salaires de l’application Android : net total, net moyen et bulletins du mois, en lecture seule"></figure>
     </div>
     <p class="hstage-cap rise" style="--d:.44s">Windows pour tout gérer, Android pour consulter. Captures avec des données fictives.</p>
@@ -370,9 +391,9 @@ footer .links a{margin-right:16px}
     <div class="wrap">
       <div class="head"><span class="eyebrow">Deux espaces, un foyer</span><h2>Ce qui entre, ce qui sort.</h2></div>
       <div class="duo">
-        <a class="space res" href="#ressources"><div class="pic"><img src="img/res_tableau.jpg?v=10" width="2400" height="1500" alt="Tableau de bord de l’espace Ressources" loading="lazy"></div>
+        <a class="space res" href="#ressources"><div class="pic"><img src="img/res_tableau.jpg?v=11" width="2400" height="1500" alt="Tableau de bord de l’espace Ressources" loading="lazy"></div>
           <div class="tx"><h3>Ressources</h3><p>Contrats de travail, salaires, aides et droits, documents, courriers et analyse : tout ce qui rentre dans le foyer.</p><span class="go">Parcourir l’espace →</span></div></a>
-        <a class="space dep" href="#depenses"><div class="pic"><img src="img/dep_reste.jpg?v=9" width="2400" height="1500" alt="Page « Reste à vivre » de l’espace Dépenses" loading="lazy"></div>
+        <a class="space dep" href="#depenses"><div class="pic"><img src="img/dep_reste.jpg?v=11" width="2400" height="1500" alt="Page « Reste à vivre » de l’espace Dépenses" loading="lazy"></div>
           <div class="tx"><h3>Dépenses</h3><p>Frais obligatoires, crédits et dettes, reste à vivre, dossiers de réclamation et projets : tout ce qui sort.</p><span class="go">Parcourir l’espace →</span></div></a>
       </div>
     </div>
@@ -413,18 +434,18 @@ footer .links a{margin-right:16px}
       <div class="head"><span class="eyebrow">Espace Ressources</span><h2>Tout ce qui rentre dans le foyer, enfin au même endroit.</h2><p>Choisissez une page dans la liste pour la voir en vrai. Les captures utilisent des données fictives.</p></div>
       <div class="show res" data-show>
         <div class="list" role="tablist" aria-label="Pages de l’espace Ressources">
-          <button role="tab" aria-selected="true" data-src="img/res_accueil.jpg?v=7" data-alt="Accueil de l’espace Ressources : le geste du moment et cinq tuiles pour agir" data-cap="Chaque matin, un geste à la fois : le plus utile du moment, puis cinq tuiles pour ajouter un contrat, un salaire, une aide, rédiger un courrier ou vérifier ses droits."><b>Accueil</b><span>Le geste du moment, cinq tuiles</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_tableau.jpg?v=10" data-alt="Tableau de bord : ressources du mois, démarches à faire, répartition mensuelle" data-cap="Où en est mon foyer ? Les ressources de l’année, ce qu’il faut faire maintenant et ce qui arrive, en un coup d’œil."><b>Tableau de bord</b><span>L’état du foyer en un coup d’œil</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_contrats.jpg?v=9" data-alt="Contrats de travail : liste des contrats avec leur document" data-cap="Chaque contrat est rangé avec son document. Providentia signale ceux dont le contrat signé n’est pas encore classé."><b>Contrats de travail</b><span>Chaque contrat, avec son document</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_salaires.jpg?v=9" data-alt="Salaires : bulletins par mois avec total, net moyen et heures" data-cap="Chaque rémunération est reliée à son contrat et à son bulletin. Le total, le net moyen et les heures du mois se lisent à droite."><b>Salaires</b><span>Bulletins, net, heures</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_aides.jpg?v=9" data-alt="Aides et droits : aides enregistrées par organisme" data-cap="Les aides reçues, organisme par organisme, avec leur fréquence. « Vérifier les droits » propose des pistes à examiner."><b>Aides et droits</b><span>Ce qui est versé, ce qui est à vérifier</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_analyse.jpg?v=9" data-alt="Analyse : évolution mensuelle des ressources par membre du foyer" data-cap="D’où vient l’argent du foyer, et qui y contribue ? Évolution mois par mois, répartition entre salaires, aides et autres ressources."><b>Analyse</b><span>D’où vient l’argent du foyer</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_documents.jpg?v=9" data-alt="Documents : coffre-fort classé par type, personne et employeur" data-cap="Un coffre-fort de documents : bulletins, contrats, justificatifs, classés par type, par personne et par employeur."><b>Documents</b><span>Le coffre-fort du foyer</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_traiter.jpg?v=9" data-alt="À traiter : démarches classées de la plus pressée à la plus tranquille" data-cap="Une chose à la fois : les démarches sont classées de la plus pressée à la plus tranquille, avec un bouton pour les démarrer."><b>À traiter</b><span>Une démarche à la fois</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_foyer.jpg?v=9" data-alt="Foyer : logement, loyer, charges et membres" data-cap="Le logement (loyer, charges, total) et les personnes qui composent le foyer, réunis au même endroit."><b>Foyer</b><span>Logement et membres</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_pause.jpg?v=3" data-alt="Faire une pause : respiration guidée, sudoku, puzzle, sons doux et poème du jour" data-cap="Un moment pour souffler, sans quitter Providentia : un cercle qui guide la respiration, un sudoku, un puzzle à reconstituer, des sons doux et un poème du jour. Rien n’est envoyé : tout reste sur l’appareil et fonctionne sans Internet."><b>Faire une pause</b><span>Respirer, jouer, écouter</span></button>
+          <button role="tab" aria-selected="true" data-src="img/res_accueil.jpg?v=11" data-alt="Accueil de l’espace Ressources : le geste du moment et cinq cartes avec les vrais chiffres" data-cap="Chaque matin, un geste à la fois : le plus utile du moment, puis cinq cartes avec vos vrais chiffres — tâches à traiter, revenus, droits et aides, courriers — chacune avec ses boutons pour agir."><b>Accueil</b><span>Le geste du moment et cinq cartes</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_tableau.jpg?v=11" data-alt="Tableau de bord : ressources du mois, démarches à faire, répartition mensuelle" data-cap="Où en est mon foyer ? Les ressources de l’année, ce qu’il faut faire maintenant et ce qui arrive, en un coup d’œil."><b>Tableau de bord</b><span>L’état du foyer en un coup d’œil</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_contrats.jpg?v=11" data-alt="Contrats de travail : liste des contrats avec leur document" data-cap="Chaque contrat est rangé avec son document. Providentia signale ceux dont le contrat signé n’est pas encore classé."><b>Contrats de travail</b><span>Chaque contrat, avec son document</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_salaires.jpg?v=11" data-alt="Salaires : bulletins par mois avec total, net moyen et heures" data-cap="Chaque rémunération est reliée à son contrat et à son bulletin. Le total, le net moyen et les heures du mois se lisent à droite."><b>Salaires</b><span>Bulletins, net, heures</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_aides.jpg?v=11" data-alt="Aides et droits : aides enregistrées par organisme" data-cap="Les aides reçues, organisme par organisme, avec leur fréquence. « Vérifier les droits » propose des pistes à examiner."><b>Aides et droits</b><span>Ce qui est versé, ce qui est à vérifier</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_analyse.jpg?v=11" data-alt="Analyse : évolution mensuelle des ressources par membre du foyer" data-cap="D’où vient l’argent du foyer, et qui y contribue ? Évolution mois par mois, répartition entre salaires, aides et autres ressources."><b>Analyse</b><span>D’où vient l’argent du foyer</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_documents.jpg?v=11" data-alt="Documents : coffre-fort classé par type, personne et employeur" data-cap="Un coffre-fort de documents : bulletins, contrats, justificatifs, classés par type, par personne et par employeur."><b>Documents</b><span>Le coffre-fort du foyer</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_traiter.jpg?v=11" data-alt="À traiter : démarches classées de la plus pressée à la plus tranquille" data-cap="Une chose à la fois : les démarches sont classées de la plus pressée à la plus tranquille, avec un bouton pour les démarrer."><b>À traiter</b><span>Une démarche à la fois</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_foyer.jpg?v=11" data-alt="Foyer : logement, loyer, charges, membres et parcours" data-cap="Le logement (loyer, charges, total), les personnes qui composent le foyer et leur parcours, réunis au même endroit."><b>Foyer</b><span>Logement et membres</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_pause.jpg?v=11" data-alt="Faire une pause : respiration guidée, sudoku, puzzle, sons doux et poème du jour" data-cap="Un moment pour souffler, sans quitter Providentia : un cercle qui guide la respiration, un sudoku, un puzzle à reconstituer, des sons doux et un poème du jour. Rien n’est envoyé : tout reste sur l’appareil et fonctionne sans Internet."><b>Faire une pause</b><span>Respirer, jouer, écouter</span></button>
         </div>
-        <figure class="stage" style="margin:0"><div class="wbox"><div class="win"><div class="chrome"><i></i><i></i><i></i></div><img data-stage src="img/res_accueil.jpg?v=7" width="2400" height="1500" alt="Accueil de l’espace Ressources : le geste du moment et cinq tuiles pour agir"></div></div><figcaption data-cap-out>Chaque matin, un geste à la fois : le plus utile du moment, puis cinq tuiles pour ajouter un contrat, un salaire, une aide, rédiger un courrier ou vérifier ses droits.</figcaption></figure>
+        <figure class="stage" style="margin:0"><div class="wbox"><div class="win"><div class="chrome"><i></i><i></i><i></i></div><img data-stage src="img/res_accueil.jpg?v=11" width="2400" height="1500" alt="Accueil de l’espace Ressources : le geste du moment et cinq cartes avec les vrais chiffres"></div></div><figcaption data-cap-out>Chaque matin, un geste à la fois : le plus utile du moment, puis cinq cartes avec vos vrais chiffres — tâches à traiter, revenus, droits et aides, courriers — chacune avec ses boutons pour agir.</figcaption></figure>
       </div>
     </div>
   </section>
@@ -445,14 +466,14 @@ footer .links a{margin-right:16px}
       <div class="head"><span class="eyebrow">Espace Dépenses</span><h2>Ce qui sort, ce qui arrive, ce qu’il reste.</h2><p>Choisissez une page dans la liste pour la voir en vrai. Les captures utilisent des données fictives.</p></div>
       <div class="show dep" data-show>
         <div class="list" role="tablist" aria-label="Pages de l’espace Dépenses">
-          <button role="tab" aria-selected="true" data-src="img/dep_accueil.jpg?v=8" data-alt="Accueil des Dépenses : le geste du moment et cinq grandes tuiles" data-cap="Le portail d’accueil propose le geste du moment (ici, régler un prêt), puis cinq grandes entrées : engagement, dépense, échéances, problème, reste à vivre."><b>Accueil</b><span>Le geste du moment</span></button>
-          <button role="tab" aria-selected="false" data-src="img/dep_frais.jpg?v=9" data-alt="Frais obligatoires : total, répartition par catégorie et liste des dépenses" data-cap="Loyer, assurances, énergie, télécom : le total des frais obligatoires, leur répartition par catégorie et la liste, avec ce qui est déjà réglé."><b>Frais obligatoires</b><span>Loyer, assurances, énergie…</span></button>
-          <button role="tab" aria-selected="false" data-src="img/dep_credits.jpg?v=9" data-alt="Crédits et dettes : reste dû, mensualités et liste des crédits" data-cap="Le reste dû, les mensualités et le taux d’endettement se calculent à partir des crédits saisis ; la liste détaille chaque crédit."><b>Crédits et dettes</b><span>Reste dû et mensualités</span></button>
-          <button role="tab" aria-selected="false" data-src="img/dep_reste.jpg?v=9" data-alt="Reste à vivre : ce qu’il reste après les charges du mois" data-cap="Que reste-t-il après les charges du mois ? Le reste à vivre, par jour et sur le mois, avec les échéances à venir et une simulation « Et si je dépense… ? »."><b>Reste à vivre</b><span>Ce qu’il reste après les charges</span></button>
-          <button role="tab" aria-selected="false" data-src="img/dep_dossiers.jpg?v=9" data-alt="Dossiers : un litige suivi étape par étape" data-cap="Un litige, une facture contestée : chaque dossier avance étape par étape, jusqu’au courrier de réclamation que vous relisez avant l’envoi."><b>Dossiers</b><span>Réclamations, étape par étape</span></button>
-          <button role="tab" aria-selected="false" data-src="img/dep_projets.jpg?v=9" data-alt="Projets : budget, étapes et dates" data-cap="Un projet, une étape après l’autre : budget, étapes à franchir, dépenses réalisées et échéances à surveiller."><b>Projets</b><span>Un objectif, des étapes</span></button>
+          <button role="tab" aria-selected="true" data-src="img/dep_accueil.jpg?v=11" data-alt="Accueil des Dépenses : le geste du moment et cinq cartes avec les vrais chiffres" data-cap="L’accueil propose le geste du moment (ici, régler un prêt), puis cinq cartes avec vos chiffres : ce qui arrive, frais et engagements, dossiers, reste à vivre, tableau de bord."><b>Accueil</b><span>Le geste du moment</span></button>
+          <button role="tab" aria-selected="false" data-src="img/dep_frais.jpg?v=11" data-alt="Frais obligatoires : total, répartition par catégorie et liste des dépenses" data-cap="Loyer, assurances, énergie, télécom : le total des frais obligatoires, leur répartition par catégorie et la liste, avec ce qui est déjà réglé."><b>Frais obligatoires</b><span>Loyer, assurances, énergie…</span></button>
+          <button role="tab" aria-selected="false" data-src="img/dep_credits.jpg?v=11" data-alt="Crédits et dettes : reste dû, mensualités et liste des crédits" data-cap="Le reste dû, les mensualités et le taux d’endettement se calculent à partir des crédits saisis ; la liste détaille chaque crédit."><b>Crédits et dettes</b><span>Reste dû et mensualités</span></button>
+          <button role="tab" aria-selected="false" data-src="img/dep_reste.jpg?v=11" data-alt="Reste à vivre : ce qu’il reste après les charges du mois" data-cap="Que reste-t-il après les charges du mois ? Le reste à vivre, par jour et sur le mois, avec les échéances à venir et une simulation « Et si je dépense… ? »."><b>Reste à vivre</b><span>Ce qu’il reste après les charges</span></button>
+          <button role="tab" aria-selected="false" data-src="img/dep_dossiers.jpg?v=11" data-alt="Dossiers : à faire maintenant, en attente d’une réponse, terminés" data-cap="Un litige, une facture contestée : ce qu’il faut faire maintenant, ce qui attend une réponse, les prochains délais — et pour chaque dossier, le courrier de réclamation que vous relisez avant l’envoi."><b>Dossiers</b><span>Réclamations, étape par étape</span></button>
+          <button role="tab" aria-selected="false" data-src="img/dep_projets.jpg?v=11" data-alt="Projets : budget, étapes et dates" data-cap="Un projet, une étape après l’autre : budget, étapes à franchir, dépenses réalisées et échéances à surveiller."><b>Projets</b><span>Un objectif, des étapes</span></button>
         </div>
-        <figure class="stage" style="margin:0"><div class="wbox"><div class="win"><div class="chrome"><i></i><i></i><i></i></div><img data-stage src="img/dep_accueil.jpg?v=8" width="2400" height="1500" alt="Accueil des Dépenses : le geste du moment et cinq grandes tuiles"></div></div><figcaption data-cap-out>Le portail d’accueil propose le geste du moment (ici, régler un prêt), puis cinq grandes entrées : engagement, dépense, échéances, problème, reste à vivre.</figcaption></figure>
+        <figure class="stage" style="margin:0"><div class="wbox"><div class="win"><div class="chrome"><i></i><i></i><i></i></div><img data-stage src="img/dep_accueil.jpg?v=11" width="2400" height="1500" alt="Accueil des Dépenses : le geste du moment et cinq cartes avec les vrais chiffres"></div></div><figcaption data-cap-out>L’accueil propose le geste du moment (ici, régler un prêt), puis cinq cartes avec vos chiffres : ce qui arrive, frais et engagements, dossiers, reste à vivre, tableau de bord.</figcaption></figure>
       </div>
     </div>
   </section>
@@ -520,7 +541,7 @@ footer .links a{margin-right:16px}
   <section class="blk" style="padding-top:0">
     <div class="wrap">
       <div class="mask">
-        <div class="paper"><img src="img/dep_masquage.jpg?v=5" width="2080" height="1220" alt="Assistant « J’ai un problème » : les noms, l’adresse, le téléphone et la référence du texte sont surlignés puis remplacés par des balises avant la copie vers l’IA" loading="lazy"></div>
+        <div class="paper"><img src="img/dep_masquage.jpg?v=11" width="2080" height="1220" alt="Assistant « J’ai un problème » : les noms, l’adresse, le téléphone et la référence du texte sont surlignés puis remplacés par des balises avant la copie vers l’IA" loading="lazy"></div>
         <div>
           <span class="eyebrow">Avant de consulter une IA</span>
           <h3>Vos noms restent ici, même quand vous demandez de l’aide.</h3>
@@ -554,7 +575,7 @@ footer .links a{margin-right:16px}
   </section>
   <section class="blk" style="padding-top:0">
     <div class="wrap">
-      <div class="head"><span class="eyebrow">Références</span><h3 style="font:600 24px/1.25 Fraunces,serif;margin:0">Les documents sur lesquels s’appuient ces choix.</h3></div>
+      <div class="head"><span class="eyebrow">Références</span><h3 style="font:600 24px/1.25 Poppins,Inter,sans-serif;margin:0">Les documents sur lesquels s’appuient ces choix.</h3></div>
       <ul class="plain refs">
         <li>Microsoft, <a href="https://learn.microsoft.com/en-us/windows/win32/api/dpapi/nf-dpapi-cryptprotectdata" target="_blank" rel="noopener">fonction CryptProtectData</a> (DPAPI), page mise à jour le 15 mai 2026.</li>
         <li>Zetetic, <a href="https://www.zetetic.net/sqlcipher/design/" target="_blank" rel="noopener">conception de SQLCipher</a> : AES-256 en mode CBC, authentification de chaque page par HMAC-SHA512.</li>
@@ -577,6 +598,7 @@ footer .links a{margin-right:16px}
           <h3>🖥️ Windows</h3>
           <a class="btn" href="https://github.com/mailtomehome-stack/providentia/releases/latest/download/Providentia-Setup.exe" rel="noopener">Télécharger pour Windows</a>
           <p class="ver">Version 143.5 · 44 Mo</p>
+          <p class="ver">Espace disque requis à l’installation : 162,9 Mo</p>
           <ol class="steps">
             <li><span><strong>Téléchargez</strong> puis ouvrez le fichier d’installation.</span></li>
             <li><span><strong>Si Windows affiche un avertissement</strong> (« Windows a protégé votre ordinateur »), choisissez <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>. Le programme est récent et encore peu téléchargé ; l’intitulé exact peut varier selon la version de Windows.</span></li>
