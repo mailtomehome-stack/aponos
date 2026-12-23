@@ -7,25 +7,20 @@
 <title>À propos d'Aponos</title>
 <meta name="description" content="Le principe d'Aponos, les droits, les mentions légales et le contact.">
 <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png?v=8">
+<script>try{if(localStorage.getItem('providentia-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <style>
 /* Page À propos, reprise du modèle de Notenca 1.10.3, sans les QR codes.
    Tout est limité à .apropos : le reste du site n'est pas touché. */
 .apropos{
-  --bg:light-dark(#ffffff,#0f1530);      /* fond */
-  --ink:light-dark(#131833,#eef0fa);     /* texte */
-  --mute:light-dark(#545a78,#cdd2e8);    /* texte secondaire */
-  --band:#1b2556;                        /* bandeau bleu nuit */
-  --bandink:#ffffff;                     /* texte du bandeau */
-  --bandline:#33407a;                    /* bordure du bandeau */
-  --panel:light-dark(#f2f3f9,#182042);   /* fond des encadrés */
-  --line:light-dark(#d9dcea,#2b3462);    /* bordures */
-  --acc:#76b82a;                         /* vert pomme */
-  --acclight:#a9e06c;                    /* vert clair sur le bandeau */
-  --accbg:light-dark(#f1f8e8,#26331c);   /* fond du volet choisi */
-  color-scheme:light dark;               /* suit l'appareil ; « light » ou « dark » pour forcer */
+  --bg:#f3f6fc;--card:#ffffff;--ink:#0b1a3a;--mute:#485c7e;--line:#d9e2f2;
+  --blue:#1f56c4;--blue-s:#dde8fb;--acc:#1f56c4;
   background:var(--bg);color:var(--ink);
-  font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  padding:14px max(5vw,16px) 16px;
+  font:400 16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  padding:14px max(5vw,16px) 24px;
+}
+:root[data-theme=dark] .apropos{
+  --bg:#071226;--card:#0e1f40;--ink:#eaf1ff;--mute:#a9bad8;--line:#1e3358;
+  --blue:#8db6ff;--blue-s:#14295a;--acc:#8db6ff;
 }
 .apropos,.apropos *{box-sizing:border-box;min-width:0}
 .apropos .ap-wrap{max-width:1240px;margin:0 auto}
@@ -111,7 +106,39 @@
 .apropos .mail{color:inherit;font-weight:700;text-underline-offset:3px}
 .apropos a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 
-:root{color-scheme:light dark}body{margin:0;background:light-dark(#ffffff,#0f1530)}
+
+/* Habillage « nuit et fleur », celui de l'accueil d'Aponos.
+   Clair par défaut ; sombre si on l'a choisi sur l'accueil (même réglage). */
+@font-face{font-family:Poppins;font-weight:600;font-display:swap;src:url(../polices/poppins-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(../polices/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(../polices/inter-latin-700-normal.woff2) format('woff2')}
+:root{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body{margin:0;background:#f3f6fc}:root[data-theme=dark] body{background:#071226}
+.apropos :is(h1,.ab-card h2){font-family:Poppins,Inter,sans-serif;font-weight:600;letter-spacing:-.03em}
+.apropos h1{font-size:32px}
+.apropos .ap-chip{background:var(--card);border-radius:999px}
+.apropos .ap-chip[aria-pressed=true]{background:var(--blue-s);color:var(--blue);border-color:var(--blue)}
+.apropos .ab-hero{grid-template-columns:72px minmax(0,.9fr) minmax(0,1.2fr);gap:14px 24px;border:0;border-radius:28px;color:#fff;background:radial-gradient(52% 78% at 88% 6%,rgba(40,200,150,.42),transparent 66%),radial-gradient(48% 70% at 8% 0%,rgba(80,140,255,.5),transparent 66%),linear-gradient(165deg,#0a1f4d 0%,#0e3584 58%,#0c5a55 100%)}
+.apropos .ab-hero::before{content:"";width:72px;height:72px;border-radius:19px;background:url(../img/aponos-emblem.png) center/cover no-repeat}
+.apropos .ab-hero .brand{font:600 28px/1.1 Poppins,Inter,sans-serif;letter-spacing:-.04em}
+.apropos .ab-hero .motto em{color:#ffd983}
+.apropos .ab-hero .txt{color:#fff;border-left-color:#f4b63c}
+.apropos :is(.ab-card,.ab-box){background:var(--card);border-radius:22px;box-shadow:0 26px 46px -36px rgba(10,31,77,.4)}
+.apropos .ab-card{position:relative;overflow:hidden;--n:linear-gradient(135deg,#1f56c4,#6aa2ff)}
+.apropos .ab-card:nth-child(2){--n:linear-gradient(135deg,#0d8f66,#52dcaf)}
+.apropos .ab-card:nth-child(3){--n:linear-gradient(135deg,#df8a08,#ffc860)}
+.apropos .ab-card:nth-child(4){--n:linear-gradient(135deg,#0a1f4d,#2f72e6)}
+:root[data-theme=dark] .apropos .ab-card:nth-child(4){--n:linear-gradient(135deg,#4f78d0,#a9c8ff)}
+.apropos .ab-card::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--n)}
+.apropos .ab-card .n{font:600 28px/1 Poppins,Inter,sans-serif;letter-spacing:-.05em;color:transparent;background:var(--n);-webkit-background-clip:text;background-clip:text;padding-right:2px}
+.apropos .ab-box h2{color:var(--blue)}
+.apropos .ab-box h2::before{content:"";display:inline-block;vertical-align:middle;width:22px;height:3px;border-radius:2px;margin-right:10px;background:linear-gradient(90deg,#1f56c4,#14946a)}
+.apropos .mail,.apropos .retour{color:var(--blue)}
+@media(max-width:760px){
+  .apropos .ab-hero{grid-template-columns:56px minmax(0,1fr);gap:12px 14px}
+  .apropos .ab-hero::before{width:56px;height:56px;border-radius:15px}
+  .apropos .ab-hero .txt{grid-column:1/-1;border-left:0;padding-left:0}
+}
 </style>
 <noscript><style>.apropos .ap-chips{display:none}.apropos[data-volet=""] .ab-low{display:grid}</style></noscript>
 </head>
