@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>À propos d'Aponos</title>
+<meta name="description" content="Le principe d'Aponos, les droits, les mentions légales et le contact.">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png?v=8">
+<style>
+/* Page À propos, reprise du modèle de Notenca 1.10.3, sans les QR codes.
+   Tout est limité à .apropos : le reste du site n'est pas touché. */
+.apropos{
+  --bg:light-dark(#ffffff,#0f1530);      /* fond */
+  --ink:light-dark(#131833,#eef0fa);     /* texte */
+  --mute:light-dark(#545a78,#cdd2e8);    /* texte secondaire */
+  --band:#1b2556;                        /* bandeau bleu nuit */
+  --bandink:#ffffff;                     /* texte du bandeau */
+  --bandline:#33407a;                    /* bordure du bandeau */
+  --panel:light-dark(#f2f3f9,#182042);   /* fond des encadrés */
+  --line:light-dark(#d9dcea,#2b3462);    /* bordures */
+  --acc:#76b82a;                         /* vert pomme */
+  --acclight:#a9e06c;                    /* vert clair sur le bandeau */
+  --accbg:light-dark(#f1f8e8,#26331c);   /* fond du volet choisi */
+  color-scheme:light dark;               /* suit l'appareil ; « light » ou « dark » pour forcer */
+  background:var(--bg);color:var(--ink);
+  font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding:14px max(5vw,16px) 16px;
+}
+.apropos,.apropos *{box-sizing:border-box;min-width:0}
+.apropos .ap-wrap{max-width:1240px;margin:0 auto}
+.apropos h1{font-size:22px;line-height:1.15;margin:0 0 8px}
+.apropos p{margin:0 0 10px}
+.apropos button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:8px 14px}
+.apropos button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+
+/* volets (téléphone) */
+.apropos .ap-chips{display:flex;flex-wrap:wrap;gap:8px}
+.apropos .ap-chip{min-height:44px;border-radius:22px;padding:4px 13px;font-size:15px}
+.apropos .ap-chip[aria-pressed=true]{background:var(--accbg);color:var(--ink);border-color:var(--acc);font-weight:700}
+
+/* bandeau */
+.apropos .ab-hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:14px 32px;align-items:center;background:var(--band);color:var(--bandink);border:1px solid var(--bandline);border-radius:18px;padding:clamp(14px,1.6vw,18px) clamp(16px,2.2vw,24px)}
+.apropos .ab-hero .brand{font:400 24px/1.1 Georgia,"Times New Roman",serif;display:block;margin-bottom:4px}
+.apropos .ab-hero .motto{font-size:18px;font-weight:700;line-height:1.3;margin:0}
+.apropos .ab-hero .motto em{font-style:normal;color:var(--acclight)}
+.apropos .ab-hero .txt{margin:0;color:var(--bandink);font-size:15px;border-left:3px solid var(--acc);padding-left:16px}
+
+/* cartes */
+.apropos .ab-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0}
+.apropos .ab-card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.apropos .ab-card .n{float:right;font:400 22px/1 Georgia,"Times New Roman",serif;color:var(--mute)}
+.apropos .ab-card h2{margin:0 0 2px;font-size:17px}
+.apropos .ab-card p{font-size:14px;line-height:1.45;color:var(--mute);margin:0}
+.apropos .ab-card .lead{font-weight:700;font-size:15px;margin:0 0 4px}
+
+/* dons et droits */
+.apropos .ab-low{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px}
+.apropos .ab-box{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+.apropos .ab-box h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px}
+.apropos .ab-box p{font-size:14px;line-height:1.45;margin:0 0 6px}
+.apropos .ab-box p.mute{font-size:13px;margin:6px 0 0;color:var(--mute)}
+
+/* tablette */
+@media(max-width:1000px){.apropos .ab-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ordinateur et tablette */
+@media(min-width:761px){.apropos .ap-chips{display:none}}
+@media(min-width:761px) and (max-height:880px){
+  .apropos{padding-block:8px}
+  .apropos h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .apropos .ab-hero{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);padding:10px 20px}
+  .apropos .ab-hero .brand{font-size:21px}
+  .apropos .ab-hero .motto{font-size:16px}
+  .apropos .ab-hero .txt{font-size:14px;line-height:1.4}
+  .apropos .ab-cards{margin:8px 0;gap:8px}
+  .apropos .ab-low{gap:8px;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr)}
+  .apropos .ab-card{padding:8px 12px}
+  .apropos .ab-card h2{font-size:16px}
+  .apropos .ab-card p{font-size:13px;line-height:1.38}
+  .apropos .ab-card .lead{font-size:14px;margin-bottom:2px}
+  .apropos .ab-box{padding:8px 14px}
+  .apropos .ab-box h2{margin-bottom:4px}
+  .apropos .ab-box p{font-size:13px;line-height:1.38;margin-bottom:3px}
+  .apropos .ab-box p.mute{margin-top:4px}
+}
+
+/* téléphone : un volet à la fois */
+@media(max-width:760px){
+  .apropos .ap-desk{display:none}
+  .apropos .ap-wrap{display:flex;flex-direction:column;gap:10px}
+  .apropos .ab-hero,.apropos .ab-low{grid-template-columns:minmax(0,1fr)}
+  .apropos .ab-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
+  .apropos .ab-low{gap:10px}
+  .apropos .ab-card .lead{margin:0}
+  .apropos .ab-hero .txt{line-height:1.42}
+  .apropos[data-volet=""] .ab-low,
+  .apropos[data-volet=merci] :is(.ab-hero,.ab-cards,[data-bloc=droits]),
+  .apropos[data-volet=droits] :is(.ab-hero,.ab-cards,[data-bloc=merci]){display:none}
+}
+@media(max-width:760px) and (max-height:700px){
+  .apropos{padding-block:10px}
+  .apropos .ap-wrap{gap:9px}
+  .apropos .ab-card{padding:8px 12px}
+  .apropos .ab-hero{padding:10px 14px}
+}
+
+.apropos h2{font-size:17px;line-height:1.3;margin:0 0 2px}
+.apropos .ab-box h2{font-size:13px;line-height:1.55;letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px}
+.apropos .retour{display:inline-block;padding:10px 0;color:inherit;text-underline-offset:4px}
+.apropos .mail{color:inherit;font-weight:700;text-underline-offset:3px}
+.apropos a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+
+:root{color-scheme:light dark}body{margin:0;background:light-dark(#ffffff,#0f1530)}
+</style>
+<noscript><style>.apropos .ap-chips{display:none}.apropos[data-volet=""] .ab-low{display:grid}</style></noscript>
+</head>
+<body>
+<main class="apropos" id="apropos" data-volet="">
+  <div class="ap-wrap">
+   <div><a class="retour" href="../">Retour à Aponos</a></div>
+   <h1>À propos</h1>
+   <div class="ap-chips" role="group" aria-label="Volets"><button type="button" class="ap-chip" data-volet="" aria-pressed="true">Le principe</button><button type="button" class="ap-chip" data-volet="merci" aria-pressed="false">Un merci</button><button type="button" class="ap-chip" data-volet="droits" aria-pressed="false">Droits</button></div>
+   <div class="ab-hero">
+    <div><b class="brand">Aponos</b><p class="motto">On respire, on repère, <em>on règle.</em></p></div>
+    <p class="txt">Contrats, salaires, aides, dépenses, courriers, CV : Aponos range la paperasse d'une maison au même endroit, sur votre ordinateur Windows, avec une copie en lecture sur Android. Il prépare, vous relisez, vous décidez : rien n'est envoyé sans vous.</p>
+   </div>
+   <div class="ab-cards">
+    <div class="ab-card"><span class="n">01</span><h2>Ranger</h2><p class="lead">Chaque papier trouve sa place.</p><p>Contrat, bulletin ou justificatif, rattaché à la bonne personne et au bon employeur.</p></div>
+    <div class="ab-card"><span class="n">02</span><h2>Suivre</h2><p class="lead">Ce qui entre, ce qui sort.</p><p>Ce qui arrive, ce qui est réglé, ce qu'il reste à vivre après les charges du mois : sans tableur, sans calcul.</p></div>
+    <div class="ab-card"><span class="n">03</span><h2>Préparer</h2><p class="lead">Un courrier, une réclamation, un CV.</p><p>Aponos prépare le texte. Les droits qu'il repère sont des pistes à vérifier, pas des décisions.</p></div>
+    <div class="ab-card"><span class="n">04</span><h2>Garder</h2><p class="lead">Vos papiers restent chez vous.</p><p>Sans compte en ligne. La base du foyer est chiffrée sur votre ordinateur, sa clé protégée par votre session Windows.</p></div>
+   </div>
+   <div class="ab-low">
+    <div class="ab-box" data-bloc="merci">
+     <h2>Un merci pour le concepteur</h2>
+     <p>Aponos est gratuit, sans compte en ligne ni abonnement.</p>
+     <p>Il est en phase de test, sur invitation. Quelque chose vous surprend, ou vous repérez une erreur ? <a class="mail" href="#mentions" role="button">Écrivez à l'éditeur</a> : c'est précisément le but de cette phase.</p>
+    </div>
+    <div class="ab-box" data-bloc="droits" id="mentions">
+     <h2>Droits et contact</h2>
+     <p>© 2026 Dominique Casoni. Aponos, ses textes, ses images et son logiciel sont protégés par le droit d'auteur. Tous droits réservés sur les éléments dont l'auteur est titulaire.</p>
+     <p>Distribution gratuite sous licence d'utilisation, liée à votre ordinateur. La gratuité n'emporte aucune cession des droits sur le logiciel.</p>
+     <p><b>Mentions légales.</b> Éditeur : Dominique Casoni, particulier, éditeur non professionnel. Contact : <a class="mail" href="#mentions" role="button">écrire à l'éditeur</a>. Hébergement : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+     <p class="mute">Mentions prévues par l'article 1-1, II, de la loi n° 2004-575 du 21 juin 2004 (LCEN). Version de test.</p>
+    </div>
+   </div>
+  </div>
+</main>
+<script>
+const page=document.querySelector('.apropos'),volets=page.querySelectorAll('.ap-chip');
+function ouvrir(v){page.dataset.volet=v;volets.forEach(x=>x.setAttribute('aria-pressed',x.dataset.volet===v))}
+volets.forEach(b=>b.addEventListener('click',()=>ouvrir(b.dataset.volet)));
+function ancre(){if(location.hash==='#mentions'){ouvrir('droits');document.getElementById('mentions').scrollIntoView()}}
+addEventListener('hashchange',ancre);ancre();
+document.querySelectorAll('.mail').forEach(a=>a.addEventListener('click',function(){this.href='mai'+'lto:'+String.fromCharCode(...[121,109,53,121,109,122,71,112,116,118,107,115,112,104,116].reverse().map(c=>c-7))}));
+</script>
+</body>
+</html>
