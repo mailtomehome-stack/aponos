@@ -32,15 +32,19 @@ class T(unittest.TestCase):
         ch, vj2, h2 = S.apply_site(self.d, win, vj['android'])
         self.assertEqual(ch, []); self.assertEqual(h2, h); self.assertEqual(vj2, vj)
     def test_corrige_un_site_perime(self):
+        # indépendant de l'état réel de la page : on la rend périmée, puis on vérifie qu'elle est corrigée
+        import re
         p = os.path.join(self.d, 'index.html')
-        h = open(p, encoding='utf-8').read().replace('Version 1.5.82', 'Version 1.5.56')
+        h = re.sub(r'(<p class="ver">Version )[\d.]+', r'\g<1>1.5.56', open(p, encoding='utf-8').read(), count=1)
         open(p, 'w', encoding='utf-8').write(h)
-        ch, vj, h2 = S.apply_site(self.d, {'version': '266.0', 'size': 50 * 1048576, 'sha256': 'ab' * 32}, '1.5.83')
-        self.assertIn('Version 1.5.83', h2); self.assertIn('Version 266.0 · 50 Mo', h2); self.assertIn('AB' * 32, h2)
-        self.assertEqual((vj['windows'], vj['android']), ('266.0', '1.5.83'))
+        ch, vj, h2 = S.apply_site(self.d, {'version': '9266.0', 'size': 50 * 1048576, 'sha256': 'ab' * 32}, '9.5.83')
+        self.assertIn('<p class="ver">Version 9.5.83', h2); self.assertNotIn('Version 1.5.56', h2)
+        self.assertIn('Version 9266.0 · 50 Mo', h2); self.assertIn('AB' * 32, h2)
+        self.assertEqual((vj['windows'], vj['android']), ('9266.0', '9.5.83'))
     def test_ne_touche_que_les_lignes_visees(self):
+        # versions volontairement différentes de toute version réelle : exactement 3 lignes doivent changer, quel que soit l'état de la page
         h = open(os.path.join(self.d, 'index.html'), encoding='utf-8').read()
-        ch, vj, h2 = S.apply_site(self.d, {'version': '266.0', 'size': 50 * 1048576, 'sha256': 'cd' * 32}, '1.5.83')
+        ch, vj, h2 = S.apply_site(self.d, {'version': '9266.0', 'size': 50 * 1048576, 'sha256': 'cd' * 32}, '9.5.83')
         a, b = h.splitlines(), h2.splitlines()
         self.assertEqual(len(a), len(b))
         self.assertEqual(sum(1 for x, y in zip(a, b) if x != y), 3)   # version+taille Windows, empreinte, version Android
