@@ -1,0 +1,47 @@
+name: Synchroniser le site avec les fichiers publiés
+
+# Le site (version.json et page d'accueil) est recalé sur les fichiers réellement présents dans la
+# publication « telechargements ». Déclenché : à chaque publication, toutes les heures (filet de sécurité,
+# par exemple après le dépôt manuel de l'installateur Windows) et à la demande.
+on:
+  workflow_dispatch:
+  release:
+    types: [published, created, edited, released]
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: synchroniser-site
+  cancel-in-progress: false
+
+jobs:
+  synchroniser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier les tests du script
+        run: python3 -I tools/test_sync_site.py
+      - name: Aligner le site
+        id: sync
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 -I tools/sync_site.py --root . --repo "$GITHUB_REPOSITORY"
+      - name: Enregistrer et publier la modification
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          git config user.name "Aponos (synchronisation automatique)"
+          git config user.email "actions@users.noreply.github.com"
+          git add version.json index.html etat-publication.json
+          git commit -m "Site : aligné sur les fichiers publiés (automatique)"
+          git push
+      - name: Demander la reconstruction de la page (au mieux)
+        if: steps.sync.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
