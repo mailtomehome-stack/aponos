@@ -576,6 +576,96 @@ header.top::before{content:"";position:absolute;inset:0 0 auto;height:5px;backgr
 @media (min-width:981px){.h2-copy{max-width:1160px}.hero2 h1 .ln{display:inline}.hero2 h1 .ln+.ln::before{content:" "}}
 @media (max-width:760px){.hero2{padding-top:18px}.hero2 h1{font-size:clamp(28px,8.4vw,44px)}.hstage{margin-top:20px}.phero{padding:26px 0 34px!important}
 .hero2 .cta{gap:8px}.hero2 .cta .btn{min-height:48px}.hero2 .ticks{gap:4px 14px;font-size:14.5px}.licnote{font-size:14.5px}}
+/* parure:début */
+/* PARURE (26/12/2026) : ouverture colorée sur chaque page, jonquille en filigrane, vagues de l'application en bas de page */
+.ouv{position:relative;isolation:isolate;padding-top:34px!important}
+.ouv::before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:var(--ouv,520px);border-radius:0 0 clamp(28px,5vw,64px) clamp(28px,5vw,64px);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='%23f3dc9c' fill-opacity='.06' stroke='%23f3dc9c' stroke-opacity='.32' stroke-width='.8'%3E%3Cpath transform='rotate(0 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(60 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(120 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(180 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(240 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(300 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Ccircle cx='100' cy='100' r='19'/%3E%3Cpath fill='none' d='M100 81l4 5 6-3 2 7 7 0-1 7 6 3-4 6 4 5-6 3 1 7-7 0-2 6-6-2-4 5-4-5-6 2-2-6-7 0 1-7-6-3 4-5-4-6 6-3-1-7 7 0 2-7 6 3z'/%3E%3C/svg%3E") calc(100% + 60px) -90px/440px no-repeat,var(--pans)}
+.ouv{--pans:linear-gradient(112deg,#7a3fb861 0 31%,transparent 31.1%),linear-gradient(112deg,transparent 0 69%,#34b88c3d 69.1%),linear-gradient(112deg,#251152,#0e2f7c 46%,#0b4a4c)}
+.ouv.vert{--pans:linear-gradient(112deg,#ffffff12 0 31%,transparent 31.1%),linear-gradient(112deg,transparent 0 69%,#5fd0a42e 69.1%),linear-gradient(112deg,#063b2d,#0b6147 52%,#0e5a5e)}
+.ouv.bleu{--pans:linear-gradient(112deg,#ffffff12 0 31%,transparent 31.1%),linear-gradient(112deg,transparent 0 69%,#7fb2ff2e 69.1%),linear-gradient(112deg,#0b2256,#1a46a0 52%,#15508f)}
+:root[data-theme="dark"] .ouv::before{filter:brightness(.78)}
+.ouv .head{margin-bottom:24px;gap:10px}
+.ouv .head h2,.ouv h2{color:#fff;font-size:clamp(28px,3.4vw,44px)}.ouv .head p{color:rgba(255,255,255,.86);font-size:17px}
+.head p{text-wrap:pretty}
+.ouv .eyebrow{color:#ffe3a6}.ouv .eyebrow::before{background:#f4b63c}
+.ouv .card .eyebrow{color:var(--blue)}.ouv .card .eyebrow::before{background:linear-gradient(90deg,var(--blue),var(--green))}
+
+/* vitrines : les pages en pastilles, la capture en grand */
+@media(min-width:981px){
+  .ouv .show{grid-template-columns:1fr;gap:26px}
+  .ouv .show .list{display:flex;flex-wrap:wrap;gap:9px}
+  .ouv .show button[role="tab"]{padding:0 17px;min-height:44px;align-content:center;border-radius:14px}
+  .ouv .show button[role="tab"] span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .ouv .show .stage{position:static;width:min(1000px,100%);margin-inline:auto!important}
+}
+.ouv .show button[role="tab"],:root[data-theme="dark"] .ouv .show button[role="tab"]{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2)}
+.ouv .show button[role="tab"] b{color:#fff;font-size:15.5px}.ouv .show button[role="tab"] span{color:rgba(255,255,255,.8)}
+.ouv .show button[role="tab"]:hover{background:rgba(255,255,255,.2)}
+.ouv .show button[role="tab"][aria-selected="true"]{background:#fff;border-color:#fff;box-shadow:0 14px 26px -14px rgba(0,0,0,.6)}
+.ouv .show.res button[aria-selected="true"] b{color:#0b6147}.ouv .show.dep button[aria-selected="true"] b{color:#1a46a0}
+.ouv .show button[role="tab"][aria-selected="true"] span{color:#48657a}
+.ouv .show button[role="tab"]:focus-visible{outline:3px solid #ffd983;outline-offset:2px}
+.ouv .show .wbox,.ouv .show.dep .wbox,:root[data-theme="dark"] .ouv .show .wbox,:root[data-theme="dark"] .ouv .show.dep .wbox{padding:0;background:none;box-shadow:none;border-radius:16px}
+.ouv .show .win{border-radius:16px;box-shadow:0 0 0 1px rgba(255,255,255,.18),0 2px 6px rgba(5,13,32,.25),0 44px 70px -34px rgba(4,16,34,.7)}
+.ouv .show figcaption{margin:22px auto 0;max-width:44em;text-align:center;text-wrap:pretty}
+
+/* téléphones : scène entière, légère inclinaison */
+.ouv.tel{--ouv:100%;padding-bottom:76px!important;color:#fff;margin-bottom:30px}
+.ouv.tel .lead{color:rgba(255,255,255,.88);font-size:18px}.ouv.tel .note{color:rgba(255,255,255,.78)}
+.ouv.tel .steps li::before{background:rgba(255,255,255,.14);color:#ffe3a6;box-shadow:inset 0 0 0 1px rgba(255,217,131,.5)}
+.ouv.tel .btn{background:linear-gradient(112deg,#ffd983 0 64%,#f4b63c 64.3%);color:#14264f;box-shadow:0 18px 34px -14px rgba(0,0,0,.6)}
+.phones::before,:root[data-theme="dark"] .phones::before{background:radial-gradient(closest-side,rgba(255,226,160,.26),transparent);box-shadow:none;border-radius:50%}
+.phones{perspective:1500px;padding:0;gap:clamp(12px,2.4vw,30px)}
+.phone,.hstage .ph2{background:linear-gradient(150deg,#8f98a8,#2a303c 14%,#12151c 55%,#2b3240 92%,#8f98a8)}
+.phones .phone{width:min(258px,48%);transition:transform .5s ease}
+.phones .phone:nth-child(1){transform:rotateY(9deg)}.phones .phone:nth-child(2){transform:rotateY(-9deg)}
+.phones .phone:hover{transform:none}
+.phone::after,.hstage .ph2::after{top:calc(var(--pp) + 6px)}
+.poche{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.6vw,34px)}
+.poche figure{margin:0;display:grid;gap:16px;justify-items:center;text-align:center}
+.poche .phone{width:100%;max-width:232px}
+.poche b{font:600 18px/1.25 Poppins,Inter,sans-serif;display:block}.poche span{color:var(--mute);font-size:15px;line-height:1.45}
+@media(max-width:860px){.poche{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:6px 20px 24px;scrollbar-width:none}.poche::-webkit-scrollbar{display:none}.poche>div{flex:0 0 62%;max-width:240px;scroll-snap-align:center}}
+.poche>div{display:grid;gap:16px;justify-items:center;text-align:center;align-content:start}
+@media(prefers-reduced-motion:reduce){.phones .phone{transition:none}}
+
+/* télécharger */
+.ouv.inst{--ouv:540px}
+.ouv.inst .lic3>div{border-color:transparent;box-shadow:0 24px 40px -26px rgba(2,10,34,.7)}
+.ouv.inst .lic3>div.on{background:linear-gradient(112deg,#fff3d6 0 70%,#ffe7b3 70.3%)}
+:root[data-theme="dark"] .ouv.inst .lic3>div.on{background:#3a2f14}
+.dl .card:nth-child(2){position:relative;overflow:hidden;grid-template-rows:repeat(7,auto) 1fr}
+.dl .card:nth-child(2) .btn{background:linear-gradient(135deg,#0f8460,#085a41);box-shadow:0 18px 30px -16px rgba(13,132,96,.85)}
+:root[data-theme="dark"] .dl .card:nth-child(2) .btn{background:linear-gradient(135deg,#7fe0bb,#3fb98c);color:#06261b}
+.dl .apercu{align-self:end;justify-self:stretch;height:300px;margin:12px -30px -30px;padding-top:34px;overflow:hidden;display:flex;justify-content:center;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 260' preserveAspectRatio='none'%3E%3Cpath fill='none' stroke='%2359c89d' stroke-opacity='.4' stroke-width='1.5' d='M0 44C300 -6 520 96 860 46S1340 -4 1600 40M0 64C300 14 520 116 860 66S1340 16 1600 60'/%3E%3Cpath fill='%2359c89d' fill-opacity='.22' d='M0 104C280 44 520 150 860 96S1360 40 1600 88V260H0z'/%3E%3Cpath fill='%232ba374' fill-opacity='.3' d='M0 160C360 110 600 206 940 152S1400 116 1600 148V260H0z'/%3E%3Cpath fill='%23187a56' fill-opacity='.36' d='M0 214C400 172 680 240 1060 200S1440 178 1600 196V260H0z'/%3E%3C/svg%3E") bottom/100% 62% no-repeat}
+.dl .apercu .phone{width:212px;flex:none;align-self:flex-start}
+@media(min-width:981px){.faq{max-width:none!important;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;align-items:start}.faq .head{grid-column:1/-1;margin-bottom:14px}.faq details+details{margin-top:0}}
+details[open]{box-shadow:var(--shadow)}
+
+/* confiance */
+.spec .row:nth-child(n+4) .tag{color:var(--blue);background:var(--blue-s)}.spec .row:nth-child(n+6) .tag{color:var(--gold);background:var(--gold-s)}.spec .row:nth-child(n+8) .tag{color:var(--blue);background:var(--blue-s)}
+@media(min-width:1000px){.spec .body:has(>.lim){grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 28px;padding-left:28px;padding-right:28px;align-items:start}.spec .body:has(>.lim)>.lim{grid-column:2;grid-row:1/span 6}.spec .body:has(>.lim)>:not(.lim){grid-column:1;margin-bottom:12px}}
+.mask .paper{padding:clamp(12px,1.8vw,22px);border:0;border-radius:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='%23f3dc9c' fill-opacity='.06' stroke='%23f3dc9c' stroke-opacity='.32' stroke-width='.8'%3E%3Cpath transform='rotate(0 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(60 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(120 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(180 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(240 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(300 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Ccircle cx='100' cy='100' r='19'/%3E%3Cpath fill='none' d='M100 81l4 5 6-3 2 7 7 0-1 7 6 3-4 6 4 5-6 3 1 7-7 0-2 6-6-2-4 5-4-5-6 2-2-6-7 0 1-7-6-3 4-5-4-6 6-3-1-7 7 0 2-7 6 3z'/%3E%3C/svg%3E") calc(100% + 50px) -70px/300px no-repeat,linear-gradient(112deg,#0b2256,#1a46a0 60%,#15508f);box-shadow:0 40px 70px -44px rgba(10,31,77,.6)}
+.mask .paper img{box-shadow:0 24px 44px -20px rgba(3,9,26,.7)}
+
+/* accueil et CV */
+.space{isolation:isolate}.space::before{content:"";position:absolute;z-index:-1;right:-70px;bottom:-80px;width:300px;height:300px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='%23f3dc9c' fill-opacity='.06' stroke='%23f3dc9c' stroke-opacity='.32' stroke-width='.8'%3E%3Cpath transform='rotate(0 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(60 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(120 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(180 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(240 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(300 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Ccircle cx='100' cy='100' r='19'/%3E%3Cpath fill='none' d='M100 81l4 5 6-3 2 7 7 0-1 7 6 3-4 6 4 5-6 3 1 7-7 0-2 6-6-2-4 5-4-5-6 2-2-6-7 0 1-7-6-3 4-5-4-6 6-3-1-7 7 0 2-7 6 3z'/%3E%3C/svg%3E") center/contain no-repeat}
+.space{position:relative;overflow:hidden}
+.cvduo .paper{padding:clamp(12px,1.8vw,20px);border:0;border-radius:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='%23f3dc9c' fill-opacity='.06' stroke='%23f3dc9c' stroke-opacity='.32' stroke-width='.8'%3E%3Cpath transform='rotate(0 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(60 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(120 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(180 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(240 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Cpath transform='rotate(300 100 100)' d='M100 84C70 74 62 40 100 10c38 30 30 64 0 74z'/%3E%3Ccircle cx='100' cy='100' r='19'/%3E%3Cpath fill='none' d='M100 81l4 5 6-3 2 7 7 0-1 7 6 3-4 6 4 5-6 3 1 7-7 0-2 6-6-2-4 5-4-5-6 2-2-6-7 0 1-7-6-3 4-5-4-6 6-3-1-7 7 0 2-7 6 3z'/%3E%3C/svg%3E") calc(100% + 50px) -70px/300px no-repeat,linear-gradient(112deg,#063b2d,#0b6147 60%,#0e5a5e);box-shadow:0 40px 70px -44px rgba(10,50,40,.6)}
+
+/* vagues de l'application, au pied de chaque page */
+.nuit{position:relative;margin-top:clamp(110px,15vw,190px)}
+.nuit::before{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:100%;height:clamp(150px,20vw,260px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 260' preserveAspectRatio='none'%3E%3Cpath fill='none' stroke='%23598bea' stroke-opacity='.4' stroke-width='1.5' d='M0 44C300 -6 520 96 860 46S1340 -4 1600 40M0 64C300 14 520 116 860 66S1340 16 1600 60'/%3E%3Cpath fill='%23598bea' fill-opacity='.22' d='M0 104C280 44 520 150 860 96S1360 40 1600 88V260H0z'/%3E%3Cpath fill='%232b5fcb' fill-opacity='.3' d='M0 160C360 110 600 206 940 152S1400 116 1600 148V260H0z'/%3E%3Cpath fill='%2318419b' fill-opacity='.36' d='M0 214C400 172 680 240 1060 200S1440 178 1600 196V260H0z'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;pointer-events:none}
+:root[data-space="res"] .nuit::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 260' preserveAspectRatio='none'%3E%3Cpath fill='none' stroke='%2359c89d' stroke-opacity='.4' stroke-width='1.5' d='M0 44C300 -6 520 96 860 46S1340 -4 1600 40M0 64C300 14 520 116 860 66S1340 16 1600 60'/%3E%3Cpath fill='%2359c89d' fill-opacity='.22' d='M0 104C280 44 520 150 860 96S1360 40 1600 88V260H0z'/%3E%3Cpath fill='%232ba374' fill-opacity='.3' d='M0 160C360 110 600 206 940 152S1400 116 1600 148V260H0z'/%3E%3Cpath fill='%23187a56' fill-opacity='.36' d='M0 214C400 172 680 240 1060 200S1440 178 1600 196V260H0z'/%3E%3C/svg%3E")}
+body{position:relative;isolation:isolate}
+:root[data-theme="dark"] .ouv .show button[role="tab"][aria-selected="true"]{background:#fff;border-color:#fff}
+.poche span{text-wrap:balance}
+@media(max-width:760px){.ouv::before{background-size:230px,auto,auto,auto;background-position:calc(100% + 80px) -60px,0 0,0 0,0 0}.space::before{width:200px;height:200px;right:-70px;bottom:-80px}
+ .phones .phone{width:47%}.ouv.tel{padding-bottom:52px!important}}
+
+:root:not([data-theme="dark"]) .ouv .show figcaption,:root:not([data-theme="dark"]) .hstage-cap{color:#26385c}
+/* parure:fin */
 </style>
 <script>document.documentElement.className='js'</script>
 <script>try{if(localStorage.getItem('providentia-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
@@ -611,7 +701,7 @@ header.top::before{content:"";position:absolute;inset:0 0 auto;height:5px;backgr
     </div>
     <div class="hstage rise" style="--d:.36s">
       <figure class="win2"><div class="bar2" aria-hidden="true"><i></i><i></i><i></i><span>Aponos</span></div><img src="img/hero_app.jpg?v=17" width="2400" height="1500" decoding="async" fetchpriority="high" alt="Écran d’accueil d’Aponos : « Bonsoir, que voulez-vous faire ? », le geste le plus pressant du foyer, quatre actions et quatre chiffres"></figure>
-      <figure class="ph2"><img src="img/hero_phone.jpg?v=3" width="720" height="1560" decoding="async" alt="Page Salaires de l’application Android : net total, net moyen et bulletins du mois, en lecture seule"></figure>
+      <figure class="ph2"><img src="img/hero_phone.jpg?v=4" width="720" height="1560" decoding="async" alt="Page Salaires de l’application Android : net total, net moyen et bulletins du mois, en lecture seule"></figure>
     </div>
     <p class="hstage-cap rise" style="--d:.44s">Windows pour tout gérer, Android pour consulter. Captures avec des données fictives.</p>
   </section>
@@ -682,7 +772,7 @@ header.top::before{content:"";position:absolute;inset:0 0 auto;height:5px;backgr
 
 <!-- ═════════ RESSOURCES ═════════ -->
 <div class="view" id="v-ressources" data-title="Ressources — Aponos">
-  <section class="blk">
+  <section class="blk ouv vert">
     <div class="wrap">
       <div class="head"><span class="eyebrow">Espace Ressources</span><h2>Tout ce qui rentre dans le foyer, enfin au même endroit.</h2><p>Choisissez une page dans la liste pour la voir en vrai. Les captures utilisent des données fictives.</p></div>
       <div class="show res" data-show>
@@ -725,7 +815,7 @@ header.top::before{content:"";position:absolute;inset:0 0 auto;height:5px;backgr
 
 <!-- ═════════ DÉPENSES ═════════ -->
 <div class="view" id="v-depenses" data-title="Dépenses — Aponos">
-  <section class="blk">
+  <section class="blk ouv bleu">
     <div class="wrap">
       <div class="head"><span class="eyebrow">Espace Dépenses</span><h2>Ce qui sort, ce qui arrive, ce qu’il reste.</h2><p>Choisissez une page dans la liste pour la voir en vrai. Les captures utilisent des données fictives.</p></div>
       <div class="show dep" data-show>
@@ -747,7 +837,7 @@ header.top::before{content:"";position:absolute;inset:0 0 auto;height:5px;backgr
 
 <!-- ═════════ TÉLÉPHONE ═════════ -->
 <div class="view" id="v-telephone" data-title="Sur téléphone — Aponos">
-  <section class="blk">
+  <section class="blk ouv tel">
     <div class="wrap split">
       <div>
         <span class="eyebrow">Sur téléphone</span>
@@ -762,11 +852,17 @@ header.top::before{content:"";position:absolute;inset:0 0 auto;height:5px;backgr
         <div class="cta"><a class="btn" href="#telecharger">Télécharger l’application</a></div>
       </div>
       <div class="phones" aria-label="Captures de l’application mobile">
-        <figure class="phone"><img src="img/tel_res.jpg?v=5" width="720" height="1608" decoding="async" loading="lazy" alt="Application Android, espace Ressources : l’accueil avec le bilan du foyer et le geste du moment, un avis d’imposition à enregistrer"></figure>
-        <figure class="phone"><img src="img/tel_dep.jpg?v=5" width="720" height="1608" decoding="async" loading="lazy" alt="Application Android, espace Dépenses : l’accueil avec le geste du moment, un prêt à régler"></figure>
+        <figure class="phone"><img src="img/tel_res.jpg?v=6" width="720" height="1608" decoding="async" loading="lazy" alt="Application Android, tableau de bord des Ressources : total de l’année, salaires, aides et alertes"></figure>
+        <figure class="phone"><img src="img/tel_dep.jpg?v=6" width="720" height="1608" decoding="async" loading="lazy" alt="Application Android, page « Reste à vivre » : ce qu’il reste pour le mois et par jour, puis les échéances"></figure>
       </div>
     </div>
   </section>
+  <!-- poche:début --><section class="blk">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">Dans la poche</span><h2>L’essentiel, page après page.</h2><p>Les mêmes espaces que sur l’ordinateur, vert pour ce qui rentre, bleu pour ce qui sort.</p></div>
+      <div class="poche"><div><figure class="phone"><img src="img/tel_accueil.jpg?v=1" width="720" height="1608" decoding="async" loading="lazy" alt="Accueil des Ressources sur téléphone"></figure><div><b>Accueil</b><span>Le geste du moment, et l’état du foyer.</span></div></div><div><figure class="phone"><img src="img/tel_salaires.jpg?v=1" width="720" height="1608" decoding="async" loading="lazy" alt="Page Salaires sur téléphone"></figure><div><b>Salaires</b><span>Chaque mois, chaque bulletin.</span></div></div><div><figure class="phone"><img src="img/tel_frais.jpg?v=1" width="720" height="1608" decoding="async" loading="lazy" alt="Page Frais obligatoires sur téléphone"></figure><div><b>Frais obligatoires</b><span>Le total, puis chaque poste.</span></div></div><div><figure class="phone"><img src="img/tel_nuit.jpg?v=1" width="720" height="1608" decoding="async" loading="lazy" alt="Accueil des Dépenses sur téléphone, version nuit"></figure><div><b>Version nuit</b><span>Les mêmes pages, en teintes sombres.</span></div></div></div>
+    </div>
+  </section><!-- poche:fin -->
 </div>
 
 <!-- ═════════ CONFIANCE ═════════ -->
@@ -863,7 +959,7 @@ header.top::before{content:"";position:absolute;inset:0 0 auto;height:5px;backgr
 
 <!-- ═════════ TÉLÉCHARGER ═════════ -->
 <div class="view" id="v-telecharger" data-title="Télécharger — Aponos">
-  <section class="blk">
+  <section class="blk ouv inst">
     <div class="wrap">
       <div class="head"><span class="eyebrow">Téléchargement</span><h2>Installer Aponos.</h2><p>Gratuit, sous licence d’utilisation. La licence est liée à votre ordinateur ; elle vous est envoyée sur demande.</p></div>
       <div class="lic3" role="note" aria-label="Déroulé : installation, demande de licence, activation">
@@ -900,12 +996,13 @@ header.top::before{content:"";position:absolute;inset:0 0 auto;height:5px;backgr
             <li><span><strong>Sur le téléphone</strong> : créez votre code à six chiffres et scannez le QR code.</span></li>
           </ol>
           <p class="note" style="margin:0">Android réclame cette autorisation pour toute application qui ne vient pas de Google Play.</p>
+          <div class="apercu" aria-hidden="true"><div class="phone"><img src="img/tel_accueil.jpg?v=1" width="720" height="1608" loading="lazy" decoding="async" alt=""></div></div>
         </div>
       </div>
     </div>
   </section>
   <section class="blk" style="padding-top:0">
-    <div class="wrap" style="max-width:820px">
+    <div class="wrap faq" style="max-width:820px">
       <div class="head"><span class="eyebrow">Questions</span><h2>Ce qu’on me demande souvent.</h2></div>
       <details><summary>C’est vraiment gratuit ?</summary><p>Oui : la distribution est gratuite sous licence d’utilisation. La gratuité n’emporte aucune cession des droits sur le logiciel.</p></details>
       <details><summary>Pourquoi faut-il demander une licence ?</summary><p>Chaque licence est liée à un ordinateur précis : vous envoyez à l’éditeur le code de votre ordinateur, et il vous renvoie votre fichier de licence. En attendant, vous pouvez visiter Aponos avec une famille fictive. La demande se fait après l’installation, depuis l’application, qui prépare le message pour vous.</p></details>
