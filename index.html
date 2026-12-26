@@ -556,6 +556,15 @@ header.top::before{content:"";position:absolute;inset:0 0 auto;height:5px;backgr
 .nuit a{display:inline-flex;align-items:center;gap:16px;min-height:96px;color:#fff;text-decoration:none}.nuit img{rotate:12deg}
 .nuit b{display:block;font:500 27px/1.1 Bodoni,serif;letter-spacing:-.015em}.nuit span span{display:block;margin-top:3px;font-size:16px;color:#e6dcf8;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .nuit a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+/* En-tête resserré : accroche, bouton et début de la capture dès le premier écran */
+.hero2{padding-top:26px}.hero2 h1{font-size:clamp(32px,4.1vw,54px);line-height:1.08;margin:12px 0 10px}
+.hero2 .lead{max-width:50em;font-size:clamp(16px,1.3vw,18.5px);line-height:1.5}
+.hero2 .cta{margin:18px 0 12px}.hero2 .cta .btn{min-height:50px;padding:0 26px;font-size:16.5px}
+.licnote{max-width:none}.hstage{margin-top:26px}
+.phero{padding:34px 0 42px!important;margin-bottom:40px}.phero .head{margin-bottom:22px;gap:8px}
+@media (min-width:981px){.h2-copy{max-width:1160px}.hero2 h1 .ln{display:inline}.hero2 h1 .ln+.ln::before{content:" "}}
+@media (max-width:760px){.hero2{padding-top:18px}.hero2 h1{font-size:clamp(28px,8.4vw,44px)}.hstage{margin-top:20px}.phero{padding:26px 0 34px!important}
+.hero2 .cta{gap:8px}.hero2 .cta .btn{min-height:48px}.hero2 .ticks{gap:4px 14px;font-size:14.5px}.licnote{font-size:14.5px}}
 </style>
 <script>document.documentElement.className='js'</script>
 <script>try{if(localStorage.getItem('providentia-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
